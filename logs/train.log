@@ -1,0 +1,140 @@
+2026-06-23 00:06:20  [INFO    ]  ============================================================
+2026-06-23 00:06:20  [INFO    ]  ISTVT Training
+2026-06-23 00:06:20  [INFO    ]  ============================================================
+2026-06-23 00:06:20  [INFO    ]  Device    : cuda  (AMP=True)
+2026-06-23 00:06:20  [INFO    ]  Epochs    : 5  |  Batch: 4  |  LR: 0.0005
+2026-06-23 00:06:21  [INFO    ]  Train batches: 93  |  Val batches: 32
+2026-06-23 00:06:21  [INFO    ]  Parameters — Total: 105,140,873  Trainable: 105,140,873
+2026-06-23 00:19:48  [INFO    ]  Epoch 001/5  | Train Loss 0.5213  Acc 0.7742  | Val Loss 0.8525  Acc 0.8000  P 0.8000  R 1.0000  F1 0.8889  | LR 2.00e-04
+2026-06-23 00:19:49  [INFO    ]    ** New best val_acc 0.8000 — saved best_model.pth
+2026-06-23 00:33:17  [INFO    ]  Epoch 002/5  | Train Loss 0.5417  Acc 0.7634  | Val Loss 0.8652  Acc 0.8000  P 0.8000  R 1.0000  F1 0.8889  | LR 3.00e-04
+2026-06-23 00:46:38  [INFO    ]  Epoch 003/5  | Train Loss 0.4943  Acc 0.7930  | Val Loss 0.8117  Acc 0.8000  P 0.8000  R 1.0000  F1 0.8889  | LR 4.00e-04
+2026-06-23 01:00:01  [INFO    ]  Epoch 004/5  | Train Loss 0.4949  Acc 0.7796  | Val Loss 1.1211  Acc 0.8000  P 0.8000  R 1.0000  F1 0.8889  | LR 5.00e-04
+2026-06-23 01:13:24  [INFO    ]  Epoch 005/5  | Train Loss 0.4715  Acc 0.7876  | Val Loss 1.1989  Acc 0.8000  P 0.8000  R 1.0000  F1 0.8889  | LR 5.00e-04
+2026-06-23 01:13:25  [INFO    ]  Plots saved: training_loss.png, validation_loss.png, training_accuracy.png, validation_accuracy.png
+2026-06-23 01:13:25  [INFO    ]  Training complete.  Best Val Acc: 0.8000
+2026-06-28 02:33:29  [INFO    ]  ============================================================
+2026-06-28 02:33:29  [INFO    ]  ISTVT Training
+2026-06-28 02:33:29  [INFO    ]  ============================================================
+2026-06-28 02:33:29  [INFO    ]  Device    : cuda  (AMP=True)
+2026-06-28 02:33:29  [INFO    ]  Epochs    : 10  |  Batch: 4  |  LR: 0.0005
+2026-06-28 02:33:29  [INFO    ]  Train batches: 300  |  Val batches: 69
+2026-06-28 02:33:30  [INFO    ]  Parameters — Total: 105,140,873  Trainable: 105,140,873
+2026-06-28 03:09:11  [INFO    ]  ============================================================
+2026-06-28 03:09:11  [INFO    ]  ISTVT Training
+2026-06-28 03:09:11  [INFO    ]  ============================================================
+2026-06-28 03:09:11  [INFO    ]  Device    : cuda  (AMP=True)
+2026-06-28 03:09:11  [INFO    ]  Epochs    : 5  |  Batch: 4  |  LR: 0.0001
+2026-06-28 03:09:11  [INFO    ]  Train batches: 300  |  Val batches: 69
+2026-06-28 03:09:12  [INFO    ]  Parameters — Total: 105,140,873  Trainable: 105,140,873
+2026-06-28 03:31:00  [INFO    ]  ============================================================
+2026-06-28 03:31:00  [INFO    ]  ISTVT Training
+2026-06-28 03:31:00  [INFO    ]  ============================================================
+2026-06-28 03:31:00  [INFO    ]  Device    : cuda  (AMP=True)
+2026-06-28 03:31:00  [INFO    ]  Epochs    : 5  |  Batch: 4  |  LR: 0.0001
+2026-06-28 03:31:00  [INFO    ]  Accum steps: 4  (effective batch=16)  |  Label smoothing: 0.1
+2026-06-28 03:31:01  [INFO    ]  Train batches: 300  |  Val batches: 69
+2026-06-28 03:31:03  [INFO    ]  torch.compile: model compiled successfully
+2026-06-28 03:31:03  [INFO    ]  Parameters — Total: 105,140,873  Trainable: 105,140,873
+2026-06-28 03:34:04  [INFO    ]  ============================================================
+2026-06-28 03:34:04  [INFO    ]  ISTVT Training
+2026-06-28 03:34:04  [INFO    ]  ============================================================
+2026-06-28 03:34:04  [INFO    ]  Device    : cuda  (AMP=True)
+2026-06-28 03:34:04  [INFO    ]  Epochs    : 5  |  Batch: 4  |  LR: 0.0001
+2026-06-28 03:34:04  [INFO    ]  Accum steps: 4  (effective batch=16)  |  Label smoothing: 0.1
+2026-06-28 03:34:04  [INFO    ]  Train batches: 300  |  Val batches: 69
+2026-06-28 03:34:05  [INFO    ]  torch.compile: model compiled with backend=aot_eager
+2026-06-28 03:34:05  [INFO    ]  Parameters — Total: 105,140,873  Trainable: 105,140,873
+2026-06-28 03:41:41  [INFO    ]  ============================================================
+2026-06-28 03:41:41  [INFO    ]  ISTVT Training
+2026-06-28 03:41:41  [INFO    ]  ============================================================
+2026-06-28 03:41:41  [INFO    ]  Device    : cuda  (AMP=True)
+2026-06-28 03:41:41  [INFO    ]  Epochs    : 5  |  Batch: 4  |  LR: 0.0005
+2026-06-28 03:41:42  [INFO    ]  Train batches: 300  |  Val batches: 69
+2026-06-28 03:41:42  [INFO    ]  Parameters — Total: 105,140,873  Trainable: 105,140,873
+2026-06-28 03:48:53  [INFO    ]  ============================================================
+2026-06-28 03:48:53  [INFO    ]  ISTVT Training
+2026-06-28 03:48:53  [INFO    ]  ============================================================
+2026-06-28 03:48:53  [INFO    ]  Device    : cuda  (AMP=True)
+2026-06-28 03:48:53  [INFO    ]  Epochs    : 5  |  Batch: 4  |  LR: 0.0005
+2026-06-28 03:48:53  [INFO    ]  Train batches: 118  |  Val batches: 50
+2026-06-28 03:48:53  [INFO    ]  Parameters — Total: 105,140,873  Trainable: 105,140,873
+2026-06-28 04:10:10  [INFO    ]  Epoch 001/5  | Train Loss 0.6393  Acc 0.6229  | Val Loss 0.7595  Acc 0.6100  P 0.5671  R 0.9300  F1 0.7045  | LR 5.00e-04
+2026-06-28 04:10:11  [INFO    ]    ** New best val_acc 0.6100 — saved best_model.pth
+2026-06-28 04:32:27  [INFO    ]  Epoch 002/5  | Train Loss 0.5237  Acc 0.7542  | Val Loss 0.9278  Acc 0.6350  P 0.5780  R 1.0000  F1 0.7326  | LR 4.27e-04
+2026-06-28 04:32:28  [INFO    ]    ** New best val_acc 0.6350 — saved best_model.pth
+2026-06-28 04:53:40  [INFO    ]  Epoch 003/5  | Train Loss 0.4714  Acc 0.7797  | Val Loss 0.9526  Acc 0.6400  P 0.5814  R 1.0000  F1 0.7353  | LR 2.50e-04
+2026-06-28 04:53:41  [INFO    ]    ** New best val_acc 0.6400 — saved best_model.pth
+2026-06-28 05:14:45  [INFO    ]  Epoch 004/5  | Train Loss 0.4406  Acc 0.7966  | Val Loss 0.9487  Acc 0.6400  P 0.5814  R 1.0000  F1 0.7353  | LR 7.32e-05
+2026-06-28 05:35:54  [INFO    ]  Epoch 005/5  | Train Loss 0.3941  Acc 0.8347  | Val Loss 1.1440  Acc 0.6300  P 0.5747  R 1.0000  F1 0.7299  | LR 0.00e+00
+2026-06-28 05:35:55  [INFO    ]  Loaded best weights from C:\EE656\checkpoints\best_model.pth for export
+2026-06-28 05:35:56  [INFO    ]  Model dump saved → C:\EE656\checkpoints\model_dump/
+2026-06-28 05:35:56  [INFO    ]    model.safetensors  — weights (upload directly to HF Hub)
+2026-06-28 05:35:56  [INFO    ]    config.json        — architecture config
+2026-06-28 05:35:56  [INFO    ]  To reload locally:
+  from safetensors.torch import load_file
+  ckpt = load_file('model_dump/model.safetensors')
+  model = ISTVT(**{k: v for k, v in cfg.items() if k in ISTVT.__init__.__code__.co_varnames})
+  model.load_state_dict(ckpt)
+2026-06-28 05:35:57  [INFO    ]  Plots saved: training_loss.png, validation_loss.png, training_accuracy.png, validation_accuracy.png
+2026-06-28 05:35:57  [INFO    ]  Training complete.  Best Val Acc: 0.6400
+2026-06-28 05:48:51  [INFO    ]  ============================================================
+2026-06-28 05:48:51  [INFO    ]  Baseline Training  :  XCEPTION
+2026-06-28 05:48:51  [INFO    ]  ============================================================
+2026-06-28 05:48:51  [INFO    ]  Config: {'model': 'xception', 'epochs': 5, 'batch_size': 16, 'lr': 0.0001, 'weight_decay': 0.0001, 'warmup_epochs': 3, 'num_workers': 0, 'seed': 42, 'no_pretrain': False, 'resume': None}
+2026-06-28 05:48:51  [INFO    ]  Device: cuda | Mixed Precision: True
+2026-06-28 05:49:06  [INFO    ]  Model: xception | Trainable parameters: 20,809,001
+2026-06-28 05:49:07  [INFO    ]  Train batches: 1 | Val batches: 1
+2026-06-28 05:49:12  [INFO    ]  Epoch 000/004  |  train_loss=0.6881  train_acc=0.6250  |  val_loss=0.7118  val_acc=0.5000  val_f1=0.6000  val_auroc=0.3125
+2026-06-28 05:49:13  [INFO    ]    >> New best val_acc=0.5000  saved to checkpoints\xception_best.pth
+2026-06-28 05:49:13  [INFO    ]  Epoch 001/004  |  train_loss=0.6503  train_acc=0.6875  |  val_loss=0.7096  val_acc=0.3750  val_f1=0.5455  val_auroc=0.3750
+2026-06-28 05:49:14  [INFO    ]  Epoch 002/004  |  train_loss=0.6687  train_acc=0.5625  |  val_loss=0.7046  val_acc=0.3750  val_f1=0.5455  val_auroc=0.3750
+2026-06-28 05:49:14  [INFO    ]  Epoch 003/004  |  train_loss=0.6160  train_acc=0.8125  |  val_loss=0.7013  val_acc=0.3750  val_f1=0.5455  val_auroc=0.3750
+2026-06-28 05:49:15  [INFO    ]  Epoch 004/004  |  train_loss=0.6052  train_acc=0.7500  |  val_loss=0.6994  val_acc=0.3750  val_f1=0.5455  val_auroc=0.4375
+2026-06-28 05:49:15  [INFO    ]  Training complete. Best val_acc=0.5000
+2026-06-28 05:50:39  [INFO    ]  ============================================================
+2026-06-28 05:50:39  [INFO    ]  Baseline Training  :  RESNET18
+2026-06-28 05:50:39  [INFO    ]  ============================================================
+2026-06-28 05:50:39  [INFO    ]  Config: {'model': 'resnet18', 'epochs': 5, 'batch_size': 4, 'lr': 0.0001, 'weight_decay': 0.0001, 'warmup_epochs': 3, 'num_workers': 0, 'seed': 42, 'no_pretrain': False, 'resume': None}
+2026-06-28 05:50:39  [INFO    ]  Device: cuda | Mixed Precision: True
+2026-06-28 05:50:47  [INFO    ]  Model: resnet18 | Trainable parameters: 11,177,025
+2026-06-28 05:50:47  [INFO    ]  Train batches: 4 | Val batches: 2
+2026-06-28 05:50:48  [INFO    ]  Epoch 000/004  |  train_loss=0.6544  train_acc=0.6875  |  val_loss=0.7641  val_acc=0.5000  val_f1=0.0000  val_auroc=0.1250
+2026-06-28 05:50:48  [INFO    ]    >> New best val_acc=0.5000  saved to checkpoints\resnet18_best.pth
+2026-06-28 05:50:48  [INFO    ]  Epoch 001/004  |  train_loss=0.6484  train_acc=0.6875  |  val_loss=0.7067  val_acc=0.6250  val_f1=0.5714  val_auroc=0.5625
+2026-06-28 05:50:48  [INFO    ]    >> New best val_acc=0.6250  saved to checkpoints\resnet18_best.pth
+2026-06-28 05:50:49  [INFO    ]  Epoch 002/004  |  train_loss=0.6351  train_acc=0.6250  |  val_loss=0.6551  val_acc=0.6250  val_f1=0.6667  val_auroc=0.7500
+2026-06-28 05:50:49  [INFO    ]  Epoch 003/004  |  train_loss=0.6045  train_acc=0.6875  |  val_loss=0.7107  val_acc=0.6250  val_f1=0.7273  val_auroc=0.6875
+2026-06-28 05:50:50  [INFO    ]  Epoch 004/004  |  train_loss=0.4819  train_acc=0.8125  |  val_loss=0.7525  val_acc=0.6250  val_f1=0.7273  val_auroc=0.6250
+2026-06-28 05:50:50  [INFO    ]  Training complete. Best val_acc=0.6250
+2026-06-28 05:51:30  [INFO    ]  ============================================================
+2026-06-28 05:51:30  [INFO    ]  Baseline Training  :  CNN_LSTM
+2026-06-28 05:51:30  [INFO    ]  ============================================================
+2026-06-28 05:51:30  [INFO    ]  Config: {'model': 'cnn_lstm', 'epochs': 5, 'batch_size': 32, 'lr': 0.0001, 'weight_decay': 0.0001, 'warmup_epochs': 3, 'num_workers': 0, 'seed': 42, 'no_pretrain': False, 'resume': None}
+2026-06-28 05:51:30  [INFO    ]  Device: cuda | Mixed Precision: True
+2026-06-28 05:51:30  [INFO    ]  Model: cnn_lstm | Trainable parameters: 12,491,585
+2026-06-28 05:51:30  [INFO    ]  Train batches: 14 | Val batches: 7
+2026-06-28 05:51:44  [INFO    ]  Epoch 000/004  |  train_loss=0.6464  train_acc=0.7054  |  val_loss=0.6953  val_acc=0.5000  val_f1=0.6667  val_auroc=0.7887
+2026-06-28 05:51:44  [INFO    ]    >> New best val_acc=0.5000  saved to checkpoints\cnn_lstm_best.pth
+2026-06-28 05:51:57  [INFO    ]  Epoch 001/004  |  train_loss=0.4943  train_acc=0.8661  |  val_loss=0.8042  val_acc=0.5300  val_f1=0.6179  val_auroc=0.6227
+2026-06-28 05:51:57  [INFO    ]    >> New best val_acc=0.5300  saved to checkpoints\cnn_lstm_best.pth
+2026-06-28 05:52:10  [INFO    ]  Epoch 002/004  |  train_loss=0.2071  train_acc=0.9665  |  val_loss=1.6575  val_acc=0.5200  val_f1=0.6098  val_auroc=0.5030
+2026-06-28 05:52:23  [INFO    ]  Epoch 003/004  |  train_loss=0.0912  train_acc=0.9777  |  val_loss=1.6339  val_acc=0.3950  val_f1=0.3164  val_auroc=0.4975
+2026-06-28 05:52:35  [INFO    ]  Epoch 004/004  |  train_loss=0.0408  train_acc=0.9933  |  val_loss=1.7683  val_acc=0.6650  val_f1=0.7491  val_auroc=0.7374
+2026-06-28 05:52:35  [INFO    ]    >> New best val_acc=0.6650  saved to checkpoints\cnn_lstm_best.pth
+2026-06-28 05:52:35  [INFO    ]  Training complete. Best val_acc=0.6650
+2026-06-28 05:53:48  [INFO    ]  Device: cuda | Mixed Precision: True
+2026-06-28 05:53:48  [INFO    ]  --- Evaluating: XCEPTION ---
+2026-06-28 05:53:49  [INFO    ]  Loaded xception    (20,809,001 parameters)
+2026-06-28 05:53:50  [INFO    ]  xception    acc=0.6250  prec=0.5714  rec=1.0000  f1=0.7273  auroc=0.4375
+2026-06-28 05:53:50  [INFO    ]  Evaluation complete. Results saved to: results\baselines
+2026-06-28 05:54:30  [INFO    ]  Device: cuda | Mixed Precision: True
+2026-06-28 05:54:30  [INFO    ]  --- Evaluating: CNN_LSTM ---
+2026-06-28 05:54:31  [INFO    ]  Loaded cnn_lstm    (12,491,585 parameters)
+2026-06-28 05:54:34  [INFO    ]  cnn_lstm    acc=0.6250  prec=0.5731  rec=0.9800  f1=0.7232  auroc=0.8061
+2026-06-28 05:54:35  [INFO    ]  Evaluation complete. Results saved to: results\baselines
+2026-06-28 05:55:00  [INFO    ]  Device: cuda | Mixed Precision: True
+2026-06-28 05:55:00  [INFO    ]  --- Evaluating: RESNET18 ---
+2026-06-28 05:55:00  [INFO    ]  Loaded resnet18    (11,177,025 parameters)
+2026-06-28 05:55:00  [INFO    ]  resnet18    acc=0.7500  prec=0.7500  rec=0.7500  f1=0.7500  auroc=0.8750
+2026-06-28 05:55:01  [INFO    ]  Evaluation complete. Results saved to: results\baselines

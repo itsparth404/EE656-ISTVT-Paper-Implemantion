@@ -1,0 +1,2 @@
+Model,Type,Parameters,Accuracy,Precision,Recall,F1,AUROC
+ResNet-18,Frame-based,"11,177,025",0.75,0.75,0.75,0.75,0.875
